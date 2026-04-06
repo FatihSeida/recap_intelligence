@@ -1,0 +1,80 @@
+﻿"Last name","First name","ID number","Email address",State,"Started on",Completed,"Time taken",Grade/100.00,"Q. 1 /20.00","Q. 2 /20.00","Q. 3 /20.00","Q. 4 /20.00","Q. 5 /20.00"
+"HANASH FASYA",RAYN,102022500336,raynhanashf@student.telkomuniversity.ac.id,Finished,"26 March 2026  1:27 PM","26 March 2026  1:29 PM","1 min 16 secs",80.00,20.00,20.00,0.00,20.00,20.00
+"HANASH FASYA",RAYN,102022500336,raynhanashf@student.telkomuniversity.ac.id,Finished,"26 March 2026  1:29 PM","26 March 2026  1:31 PM","1 min 19 secs",100.00,20.00,20.00,20.00,20.00,20.00
+"CANTIKA MAKALUNSENGE",AMANAH,102022500212,amanahcantika@student.telkomuniversity.ac.id,Finished,"26 March 2026  1:34 PM","26 March 2026  1:43 PM","9 mins 4 secs",85.00,20.00,20.00,20.00,20.00,5.00
+"CANTIKA MAKALUNSENGE",AMANAH,102022500212,amanahcantika@student.telkomuniversity.ac.id,Finished,"26 March 2026  1:43 PM","26 March 2026  1:49 PM","5 mins 45 secs",100.00,20.00,20.00,20.00,20.00,20.00
+"KHOOLIDATUL IHSANAH",ANNISA,102022500065,annisakhoolidatuli@student.telkomuniversity.ac.id,Finished,"26 March 2026  2:00 PM","26 March 2026  2:06 PM","6 mins 16 secs",100.00,20.00,20.00,20.00,20.00,20.00
+"NABILA PUTRI",JIHAN,102022500093,jihannabilaputri@student.telkomuniversity.ac.id,Finished,"26 March 2026  2:02 PM","26 March 2026  2:07 PM","4 mins 46 secs",86.67,20.00,20.00,6.67,20.00,20.00
+"NABILA PUTRI",JIHAN,102022500093,jihannabilaputri@student.telkomuniversity.ac.id,Finished,"26 March 2026  2:08 PM","26 March 2026  2:11 PM","2 mins 47 secs",100.00,20.00,20.00,20.00,20.00,20.00
+"AUGUSTA ARYASATYA KURNIAWAN",RAFA,102022500365,rafaaugustaaryasatya@student.telkomuniversity.ac.id,Finished,"26 March 2026  2:15 PM","26 March 2026  2:17 PM","2 mins 38 secs",95.00,20.00,20.00,20.00,20.00,15.00
+"REMYANO PUTRANTO",DANIEL,102022500053,danielremyano@student.telkomuniversity.ac.id,Finished,"26 March 2026  2:29 PM","26 March 2026  2:33 PM","4 mins 1 sec",55.00,5.00,20.00,20.00,0.00,10.00
+"EFFEL HASIBUAN",AURA,102022500290,auraeffelh@student.telkomuniversity.ac.id,Finished,"26 March 2026  2:31 PM","26 March 2026  2:38 PM","7 mins 30 secs",86.67,20.00,6.67,20.00,20.00,20.00
+"REMYANO PUTRANTO",DANIEL,102022500053,danielremyano@student.telkomuniversity.ac.id,Finished,"26 March 2026  2:33 PM","26 March 2026  2:39 PM","6 mins 32 secs",100.00,20.00,20.00,20.00,20.00,20.00
+"EFFEL HASIBUAN",AURA,102022500290,auraeffelh@student.telkomuniversity.ac.id,Finished,"26 March 2026  2:39 PM","26 March 2026  2:44 PM","5 mins 13 secs",76.67,15.00,6.67,20.00,15.00,20.00
+"BIMA IBRAHIM",FACHRI,102022530035,fachribimaibrahim@student.telkomuniversity.ac.id,Finished,"26 March 2026  4:08 PM","26 March 2026  4:18 PM","9 mins 52 secs",85.00,10.00,20.00,20.00,15.00,20.00
+"RADI WIRAWAN",ANDHIKA,102022500315,andhikaradiwirawan@student.telkomuniversity.ac.id,Finished,"26 March 2026  4:18 PM","26 March 2026  4:26 PM","7 mins 36 secs",95.00,20.00,20.00,20.00,15.00,20.00
+"BIMA IBRAHIM",FACHRI,102022530035,fachribimaibrahim@student.telkomuniversity.ac.id,Finished,"26 March 2026  4:19 PM","26 March 2026  4:21 PM","2 mins 33 secs",100.00,20.00,20.00,20.00,20.00,20.00
+"RADI WIRAWAN",ANDHIKA,102022500315,andhikaradiwirawan@student.telkomuniversity.ac.id,Finished,"26 March 2026  4:26 PM","26 March 2026  4:28 PM","2 mins 31 secs",86.67,20.00,6.67,20.00,20.00,20.00
+"OSCARDO FAJARAI",VLADIEN,102022500233,vladienoscardo@student.telkomuniversity.ac.id,Finished,"26 March 2026  4:29 PM","26 March 2026  4:34 PM","4 mins 46 secs",90.00,20.00,20.00,15.00,20.00,15.00
+"OSCARDO FAJARAI",VLADIEN,102022500233,vladienoscardo@student.telkomuniversity.ac.id,Finished,"26 March 2026  4:34 PM","26 March 2026  4:37 PM","3 mins 35 secs",60.00,20.00,20.00,20.00,0.00,0.00
+"OSCARDO FAJARAI",VLADIEN,102022500233,vladienoscardo@student.telkomuniversity.ac.id,Finished,"26 March 2026  4:38 PM","26 March 2026  4:41 PM","3 mins 23 secs",80.00,0.00,20.00,20.00,20.00,20.00
+"OSCARDO FAJARAI",VLADIEN,102022500233,vladienoscardo@student.telkomuniversity.ac.id,Finished,"26 March 2026  4:41 PM","26 March 2026  4:42 PM","1 min 5 secs",100.00,20.00,20.00,20.00,20.00,20.00
+"FAZRIEL ATTALLAH",MUHAMAD,102022530032,muhamadfazriel@student.telkomuniversity.ac.id,Finished,"26 March 2026  4:52 PM","26 March 2026  4:57 PM","5 mins 44 secs",85.00,20.00,20.00,5.00,20.00,20.00
+NAVY,DELSYA,102022500095,delsyanavydn@student.telkomuniversity.ac.id,Finished,"26 March 2026  4:52 PM","26 March 2026  4:59 PM","6 mins 11 secs",75.00,20.00,20.00,0.00,20.00,15.00
+NAVY,DELSYA,102022500095,delsyanavydn@student.telkomuniversity.ac.id,Finished,"26 March 2026  5:00 PM","26 March 2026  5:06 PM","5 mins 2 secs",100.00,20.00,20.00,20.00,20.00,20.00
+"FAZRIEL ATTALLAH",MUHAMAD,102022530032,muhamadfazriel@student.telkomuniversity.ac.id,Finished,"26 March 2026  5:01 PM","26 March 2026  5:06 PM","5 mins 14 secs",75.00,20.00,15.00,20.00,20.00,0.00
+"FAZRIEL ATTALLAH",MUHAMAD,102022530032,muhamadfazriel@student.telkomuniversity.ac.id,Finished,"26 March 2026  5:09 PM","26 March 2026  5:15 PM","5 mins 53 secs",86.67,6.67,20.00,20.00,20.00,20.00
+"ZIKRIL SYAWAL",MUHAMMAD,102022500288,muhammadzikrils@student.telkomuniversity.ac.id,Finished,"26 March 2026  5:12 PM","26 March 2026  5:15 PM","2 mins 40 secs",100.00,20.00,20.00,20.00,20.00,20.00
+"RAFA ABIA AHSAN WIDIANTO",MUHAMMAD,102022500041,muhammadrafaabia@student.telkomuniversity.ac.id,Finished,"26 March 2026  5:29 PM","26 March 2026  5:35 PM","6 mins 27 secs",75.00,20.00,-,15.00,20.00,20.00
+"RAFA ABIA AHSAN WIDIANTO",MUHAMMAD,102022500041,muhammadrafaabia@student.telkomuniversity.ac.id,Finished,"26 March 2026  5:36 PM","26 March 2026  5:39 PM","3 mins 11 secs",100.00,20.00,20.00,20.00,20.00,20.00
+"ALI RAMADANI",SETIA,102022500013,setiaaliramadani@student.telkomuniversity.ac.id,Finished,"26 March 2026  6:03 PM","26 March 2026  6:08 PM","5 mins 26 secs",85.00,20.00,20.00,20.00,20.00,5.00
+"ARFA WIBOWO",GAVIN,102022500161,gavinarfaw@student.telkomuniversity.ac.id,Finished,"26 March 2026  6:04 PM","26 March 2026  6:09 PM","4 mins 40 secs",100.00,20.00,20.00,20.00,20.00,20.00
+"AZKA HIDAYAT",RAIHAN,102022500085,raihanazkahidayat@student.telkomuniversity.ac.id,Finished,"26 March 2026  7:11 PM","26 March 2026  7:15 PM","4 mins 4 secs",95.00,20.00,15.00,20.00,20.00,20.00
+TRIYANTI,TRIYANTI,102022530028,triyanti@student.telkomuniversity.ac.id,Finished,"26 March 2026  7:13 PM","26 March 2026  7:18 PM","5 mins 27 secs",100.00,20.00,20.00,20.00,20.00,20.00
+"NABIL ASYRAF",MUHAMMAD,102022500279,muhammadnabilasyraf@student.telkomuniversity.ac.id,Finished,"26 March 2026  8:14 PM","26 March 2026  8:16 PM","2 mins 31 secs",70.00,0.00,15.00,20.00,20.00,15.00
+"FELIX GOLD SUCIPTO",JUAN,102022500373,juanfelixs@student.telkomuniversity.ac.id,Finished,"26 March 2026  8:16 PM","26 March 2026  8:20 PM","4 mins 22 secs",80.00,20.00,20.00,5.00,15.00,20.00
+"NABIL ASYRAF",MUHAMMAD,102022500279,muhammadnabilasyraf@student.telkomuniversity.ac.id,Finished,"26 March 2026  8:17 PM","26 March 2026  8:20 PM","3 mins 6 secs",80.00,20.00,20.00,20.00,0.00,20.00
+"NABIL ASYRAF",MUHAMMAD,102022500279,muhammadnabilasyraf@student.telkomuniversity.ac.id,Finished,"26 March 2026  8:20 PM","26 March 2026  8:22 PM","2 mins 13 secs",66.67,20.00,20.00,20.00,0.00,6.67
+"NABIL ASYRAF",MUHAMMAD,102022500279,muhammadnabilasyraf@student.telkomuniversity.ac.id,Finished,"26 March 2026  8:22 PM","26 March 2026  8:24 PM","1 min 38 secs",100.00,20.00,20.00,20.00,20.00,20.00
+"GAIZKA PRAWIRA DARMAWAN",MUHAMAD,102022500322,muhamadgaizkad@student.telkomuniversity.ac.id,Finished,"26 March 2026  9:19 PM","26 March 2026  9:24 PM","4 mins 34 secs",95.00,20.00,15.00,20.00,20.00,20.00
+"ALHAMDANIYAH BALQIS",AMALIA,102022500009,amaliaalhamdaniyah@student.telkomuniversity.ac.id,Finished,"26 March 2026  11:35 PM","26 March 2026  11:39 PM","3 mins 27 secs",80.00,20.00,0.00,20.00,20.00,20.00
+"ALHAMDANIYAH BALQIS",AMALIA,102022500009,amaliaalhamdaniyah@student.telkomuniversity.ac.id,Finished,"26 March 2026  11:39 PM","26 March 2026  11:42 PM","2 mins 48 secs",60.00,20.00,20.00,0.00,20.00,0.00
+"ALHAMDANIYAH BALQIS",AMALIA,102022500009,amaliaalhamdaniyah@student.telkomuniversity.ac.id,Finished,"26 March 2026  11:42 PM","26 March 2026  11:46 PM","3 mins 22 secs",95.00,15.00,20.00,20.00,20.00,20.00
+"ALHAMDANIYAH BALQIS",AMALIA,102022500009,amaliaalhamdaniyah@student.telkomuniversity.ac.id,Finished,"26 March 2026  11:47 PM","26 March 2026  11:50 PM","3 mins 49 secs",85.00,20.00,20.00,5.00,20.00,20.00
+"BAYU CIPTA NUGRAHA",KETUT,102022500364,ketutbayun@student.telkomuniversity.ac.id,Finished,"27 March 2026  7:05 AM","27 March 2026  7:13 AM","7 mins 45 secs",66.67,6.67,0.00,20.00,20.00,20.00
+"BAYU CIPTA NUGRAHA",KETUT,102022500364,ketutbayun@student.telkomuniversity.ac.id,Finished,"27 March 2026  7:13 AM","27 March 2026  7:19 AM","6 mins 23 secs",71.67,20.00,5.00,6.67,20.00,20.00
+"BAYU CIPTA NUGRAHA",KETUT,102022500364,ketutbayun@student.telkomuniversity.ac.id,Finished,"27 March 2026  7:19 AM","27 March 2026  7:23 AM","3 mins 22 secs",75.00,20.00,20.00,0.00,15.00,20.00
+"BAYU CIPTA NUGRAHA",KETUT,102022500364,ketutbayun@student.telkomuniversity.ac.id,Finished,"27 March 2026  7:23 AM","27 March 2026  7:25 AM","1 min 26 secs",100.00,20.00,20.00,20.00,20.00,20.00
+"ALISHA HENDRAWAN",RIZQI,102022530023,rizqialishahendrawan@student.telkomuniversity.ac.id,Finished,"27 March 2026  11:47 AM","27 March 2026  11:54 AM","7 mins 3 secs",95.00,15.00,20.00,20.00,20.00,20.00
+"ALISHA HENDRAWAN",RIZQI,102022530023,rizqialishahendrawan@student.telkomuniversity.ac.id,Finished,"27 March 2026  11:54 AM","27 March 2026  12:00 PM","5 mins 31 secs",86.67,20.00,20.00,20.00,20.00,6.67
+"AMSORI HANAPIAH",ALI,102022500080,aliamsorihanapiah@student.telkomuniversity.ac.id,Finished,"27 March 2026  2:13 PM","27 March 2026  2:15 PM","2 mins 8 secs",86.67,6.67,20.00,20.00,20.00,20.00
+"ADZKA ARROYA",MUHAMMAD,102022500160,muhammadadzkaa@student.telkomuniversity.ac.id,Finished,"27 March 2026  4:43 PM","27 March 2026  4:45 PM","1 min 59 secs",90.00,20.00,20.00,10.00,20.00,20.00
+"CALVIN SANTOSO",BEZALEEL,102022500057,bezaleelcalvin@student.telkomuniversity.ac.id,Finished,"27 March 2026  5:39 PM","27 March 2026  5:42 PM","2 mins 47 secs",60.00,20.00,0.00,20.00,0.00,20.00
+"ADITYA FASYA",ZEALUNA,102022500375,zealunaadityafasya@student.telkomuniversity.ac.id,Finished,"27 March 2026  5:39 PM","27 March 2026  5:44 PM","4 mins 39 secs",100.00,20.00,20.00,20.00,20.00,20.00
+"CALVIN SANTOSO",BEZALEEL,102022500057,bezaleelcalvin@student.telkomuniversity.ac.id,Finished,"27 March 2026  5:42 PM","27 March 2026  5:44 PM","1 min 38 secs",55.00,15.00,20.00,0.00,20.00,0.00
+"CALVIN SANTOSO",BEZALEEL,102022500057,bezaleelcalvin@student.telkomuniversity.ac.id,Finished,"27 March 2026  5:44 PM","27 March 2026  5:46 PM","2 mins 13 secs",100.00,20.00,20.00,20.00,20.00,20.00
+"ADITYA FASYA",ZEALUNA,102022500375,zealunaadityafasya@student.telkomuniversity.ac.id,Finished,"27 March 2026  6:29 PM","27 March 2026  6:32 PM","2 mins 51 secs",81.67,6.67,15.00,20.00,20.00,20.00
+"DWI ARYO PRIANTONO",REIFANDITO,102022500133,reifanditodwiaryo@student.telkomuniversity.ac.id,Finished,"27 March 2026  7:03 PM","27 March 2026  7:07 PM","4 mins 2 secs",86.67,6.67,20.00,20.00,20.00,20.00
+"ZIKRI KATHIN",AFDHAL,102022530057,afdhalzikrik@student.telkomuniversity.ac.id,Finished,"27 March 2026  7:50 PM","27 March 2026  8:06 PM","15 mins 31 secs",100.00,20.00,20.00,20.00,20.00,20.00
+"PUSPA AYU HARYANTO",DIAN,102022500283,dianpuspah@student.telkomuniversity.ac.id,Finished,"27 March 2026  8:27 PM","27 March 2026  8:31 PM","4 mins 35 secs",46.67,0.00,6.67,0.00,20.00,20.00
+"PUSPA AYU HARYANTO",DIAN,102022500283,dianpuspah@student.telkomuniversity.ac.id,Finished,"27 March 2026  8:32 PM","27 March 2026  8:35 PM","2 mins 51 secs",85.00,20.00,20.00,20.00,20.00,5.00
+"PUSPA AYU HARYANTO",DIAN,102022500283,dianpuspah@student.telkomuniversity.ac.id,Finished,"27 March 2026  8:35 PM","27 March 2026  8:36 PM","1 min 37 secs",100.00,20.00,20.00,20.00,20.00,20.00
+"HARKI FIRMANSYAH",LUTHFI,102022500159,luthfiharki@student.telkomuniversity.ac.id,Finished,"27 March 2026  10:14 PM","27 March 2026  10:29 PM","15 mins 14 secs",56.67,20.00,10.00,6.67,20.00,-
+"KAILA SILVA GIA",NURRAHMA,102022500327,nurrahmakailasilva@student.telkomuniversity.ac.id,Finished,"28 March 2026  9:29 AM","28 March 2026  9:32 AM","2 mins 47 secs",86.67,20.00,20.00,20.00,20.00,6.67
+"KAILA SILVA GIA",NURRAHMA,102022500327,nurrahmakailasilva@student.telkomuniversity.ac.id,Finished,"28 March 2026  9:32 AM","28 March 2026  9:35 AM","2 mins 28 secs",66.67,20.00,20.00,6.67,20.00,0.00
+"NABILA PUTRI",AULIA,102022500257,aulianabilap@student.telkomuniversity.ac.id,Finished,"28 March 2026  1:08 PM","28 March 2026  1:10 PM","2 mins 24 secs",85.00,20.00,20.00,20.00,20.00,5.00
+"ARKAAN SETIAWAN",NAJWAN,102022500193,najwanarkaansetiawan@student.telkomuniversity.ac.id,Finished,"28 March 2026  3:45 PM","28 March 2026  3:49 PM","4 mins 31 secs",61.67,0.00,20.00,20.00,15.00,6.67
+"ARKAAN SETIAWAN",NAJWAN,102022500193,najwanarkaansetiawan@student.telkomuniversity.ac.id,Finished,"28 March 2026  3:49 PM","28 March 2026  3:54 PM","4 mins 23 secs",100.00,20.00,20.00,20.00,20.00,20.00
+"MAULANA ARIFIN",DEVIN,102022500280,devinmaulanaa@student.telkomuniversity.ac.id,Finished,"28 March 2026  6:05 PM","28 March 2026  6:14 PM","8 mins 43 secs",85.00,5.00,20.00,20.00,20.00,20.00
+"RAY DIPUTRA",MICHAEL,102022500372,michaelraydiputra@student.telkomuniversity.ac.id,Finished,"28 March 2026  8:11 PM","28 March 2026  8:25 PM","13 mins 59 secs",66.67,0.00,20.00,20.00,6.67,20.00
+"RAY DIPUTRA",MICHAEL,102022500372,michaelraydiputra@student.telkomuniversity.ac.id,Finished,"28 March 2026  8:26 PM","28 March 2026  8:31 PM","5 mins 21 secs",85.00,20.00,20.00,20.00,20.00,5.00
+"RAY DIPUTRA",MICHAEL,102022500372,michaelraydiputra@student.telkomuniversity.ac.id,Finished,"28 March 2026  8:32 PM","28 March 2026  8:41 PM","9 mins 30 secs",85.00,20.00,20.00,20.00,5.00,20.00
+"DEVONEO MONTANO KELIAT",DARREN,102022500104,darrendevoneomontano@student.telkomuniversity.ac.id,Finished,"28 March 2026  8:45 PM","28 March 2026  8:48 PM","3 mins 13 secs",95.00,15.00,20.00,20.00,20.00,20.00
+"DWIKY SAPUTRA",RAYHAN,102022500209,rayhandwikysaputra@student.telkomuniversity.ac.id,Finished,"29 March 2026  12:19 AM","29 March 2026  12:26 AM","6 mins 3 secs",85.00,20.00,20.00,20.00,5.00,20.00
+"DWIKY SAPUTRA",RAYHAN,102022500209,rayhandwikysaputra@student.telkomuniversity.ac.id,Finished,"29 March 2026  12:26 AM","29 March 2026  12:29 AM","2 mins 58 secs",80.00,20.00,20.00,20.00,20.00,0.00
+"DWIKY SAPUTRA",RAYHAN,102022500209,rayhandwikysaputra@student.telkomuniversity.ac.id,Finished,"29 March 2026  12:29 AM","29 March 2026  12:33 AM","4 mins 8 secs",80.00,20.00,20.00,20.00,20.00,0.00
+"DWIKY SAPUTRA",RAYHAN,102022500209,rayhandwikysaputra@student.telkomuniversity.ac.id,Finished,"29 March 2026  12:33 AM","29 March 2026  12:35 AM","2 mins 6 secs",90.00,20.00,20.00,20.00,20.00,10.00
+"WAHYU RAMADHONI",REYZAR,102022500284,reyzarwahyur@student.telkomuniversity.ac.id,Finished,"29 March 2026  11:55 AM","29 March 2026  11:59 AM","3 mins 33 secs",75.00,0.00,15.00,20.00,20.00,20.00
+"WAHYU RAMADHONI",REYZAR,102022500284,reyzarwahyur@student.telkomuniversity.ac.id,Finished,"29 March 2026  11:59 AM","29 March 2026  12:03 PM","4 mins 20 secs",61.67,15.00,6.67,20.00,20.00,0.00
+"MARWAH AZYURA JENTAK",AILA,102022500378,ailamarwahj@student.telkomuniversity.ac.id,Finished,"29 March 2026  2:49 PM","29 March 2026  2:52 PM","3 mins 26 secs",100.00,20.00,20.00,20.00,20.00,20.00
+"Overall average",,,,,,,,84.38,16.71,17.41,16.94,17.78,15.53

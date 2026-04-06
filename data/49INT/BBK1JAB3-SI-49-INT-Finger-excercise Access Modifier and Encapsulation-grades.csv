@@ -1,0 +1,5 @@
+﻿"Last name","First name","ID number","Email address",State,"Started on",Completed,"Time taken",Grade/100.00,"Q. 1 /33.33","Q. 2 /33.33","Q. 3 /33.33"
+"PRAMANA HAMDANI",RASYA,102022540011,rasyapramanahamdani@student.telkomuniversity.ac.id,Finished,"1 April 2026  11:43 PM","1 April 2026  11:55 PM","12 mins 2 secs",33.33,0.00,0.00,33.33
+HUDZAIFAH,HUDZAIFAH,102022500206,hudzaifahh@student.telkomuniversity.ac.id,Finished,"4 April 2026  6:33 PM","4 April 2026  6:43 PM","10 mins 47 secs",100.00,33.33,33.33,33.33
+"RIFANTI FITRAH RIWAN LEWA",ANDI,102022540002,andirifantifitrah@student.telkomuniversity.ac.id,Finished,"4 April 2026  7:49 PM","4 April 2026  8:13 PM","23 mins 17 secs",100.00,33.33,33.33,33.33
+"Overall average",,,,,,,,77.78,22.22,22.22,33.33
